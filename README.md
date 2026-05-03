@@ -4,18 +4,18 @@ A full-stack agritech platform that helps farmers make better crop decisions usi
 
 ---
 
-## 🚀 Features
+##  Features
 
-- 🌦️ Real-time weather data integration (OpenWeatherMap API)
-- 🌱 Crop recommendation system based on environmental conditions
-- 📊 Intelligent decision-making logic (risk + trend analysis)
-- 🧩 Microservices-inspired architecture
-- 🔐 User authentication and profile support
-- 🌍 Scalable backend using APIs and edge functions
+-  Real-time weather data integration (OpenWeatherMap API)
+-  Crop recommendation system based on environmental conditions
+-  Intelligent decision-making logic (risk + trend analysis)
+-  Microservices-inspired architecture
+-  User authentication and profile support
+-  Scalable backend using APIs and edge functions
 
 ---
 
-## 🏗️ Tech Stack
+##  Tech Stack
 
 ### Frontend
 - React (Vite)
@@ -35,7 +35,7 @@ A full-stack agritech platform that helps farmers make better crop decisions usi
 
 ---
 
-## 🧠 Architecture Overview
+##  Architecture Overview
 
 - Frontend → API Layer → Services:
 - Data Service (fetch weather + crop data)
@@ -52,7 +52,7 @@ npm install
 npm run dev
 ```
 
-## 📦 Deployment
+##  Deployment
 
 - Deployed using Vercel.
 
